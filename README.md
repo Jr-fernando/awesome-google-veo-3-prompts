@@ -29,3 +29,8 @@ A curated collection of **free, zero-signup interactive JSON prompt generators**
 - 🌐 **Searchable English Directory:** https://jr-fernando.github.io/free-100-ai-marketing-calculators-veo3-telegram-bots-2027/
 - 📥 **54 Free Downloadable PDF Playbooks:** https://jr-fernando.github.io/viral-ai-tiktok-hub/central-pdfs-email-facebook-kits-ia-gratis-2027.html
 - 🗂️ **Machine-Readable JSON Catalog:** https://jr-fernando.github.io/viral-ai-tiktok-hub/api/catalog-2027.json
+
+## Architectural Renovation Timelapses & FPV Drone Fly-Throughs (2027 Update)
+- [Free Google Veo 3 Room Transformation & Construction Timelapse 4K JSON Builder](https://jr-fernando.github.io/free-google-veo-3-room-transformation-timelapse-prompt-builder/) — Locked-tripod room makeover & luxury pool hyperlapse prompts.
+- [Free Google Veo 3 FPV Drone Commercial Fly-Through 4K JSON Builder](https://jr-fernando.github.io/free-google-veo-3-fpv-drone-commercial-flythrough-prompt-builder/) — Continuous one-take FPV drone cinema prompts.
+- [216+ Free AI Marketing & Video Calculators Directory](https://jr-fernando.github.io/free-100-ai-marketing-calculators-veo3-telegram-bots-2027/)
