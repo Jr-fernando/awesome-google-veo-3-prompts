@@ -1,2 +1,31 @@
-# awesome-google-veo-3-prompts
-Awesome Google Veo 3 JSON Prompts (2027) — Free Interactive 4K 60fps Prompt Builders for Bigfoot Vlogs, Baby Podcasts, ASMR Glass Fruit, Street Interviews &amp; Product Commercials
+# Awesome Google Veo 3 JSON Prompts & Free Video Builders (2027) [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+
+A curated collection of **free, zero-signup interactive JSON prompt generators** for **Google Veo 3 / Veo 3.1 (4K 60fps + Native Spatial & Lip-Sync Audio)**, faceless YouTube Shorts, TikTok Shop ads, and AI video automation.
+
+---
+
+## 🔥 Viral Native-Dialogue & ASMR Google Veo 3 JSON Builders
+| Category | Free Interactive Tool (Zero Login) | Audio / Camera Preset |
+|---|---|---|
+| 🦍 **Bigfoot & Animal Selfie Vlogs** | [Open Bigfoot & Pet Selfie Vlog Builder](https://jr-fernando.github.io/free-google-veo-3-bigfoot-animal-selfie-vlog-prompt-builder-2027/) | 14mm Selfie-Stick POV + Native Lip-Sync |
+| 🎙️ **Talking Baby & Pet Podcasts** | [Open Talking Baby Podcast Studio Builder](https://jr-fernando.github.io/free-google-veo-3-ai-podcast-studio-json-prompt-builder-2027/) | 50mm f/1.4 Shure SM7B Studio Lip-Sync |
+| 🎤 **Man-on-the-Street Interviews** | [Open Street Interview Vox-Pop Builder](https://jr-fernando.github.io/free-google-veo-3-street-interview-json-prompt-builder-2027/) | Handheld 35mm + Foam Mic Lip-Sync |
+| 📺 **Breaking News TV Anchor Hooks** | [Open Breaking News TV Anchor Builder](https://jr-fernando.github.io/free-google-veo-3-breaking-news-tv-anchor-prompt-builder-2027/) | Live Broadcast Desk + 45%+ Thumb-Stop |
+| 💎 **ASMR Glass & Crystal Fruit Cutting** | [Open ASMR Glass Fruit Slicing Builder](https://jr-fernando.github.io/free-google-veo-3-asmr-glass-fruit-cutting-prompt-builder-2027/) | 100mm Macro + Binaural Glass Crunch Foley |
+| 👷‍♂️ **Miniature Workers & Giant Food** | [Open Tilt-Shift Miniature Diorama Builder](https://jr-fernando.github.io/free-google-veo-3-miniature-workers-tilt-shift-prompt-builder-2027/) | 90mm Tilt-Shift Macro + Tactile Foley |
+| 🏛️ **1st-Person Historical Time-Travel POV** | [Open Historical 1st-Person POV Builder](https://jr-fernando.github.io/free-google-veo-3-historical-first-person-pov-prompt-builder-2027/) | 16mm Eye-Level POV ('Wake Up in Rome') |
+| 🛍️ **Faceless TikTok Shop Unboxing** | [Open 9:16 TikTok Shop Product Video Builder](https://jr-fernando.github.io/free-tiktok-shop-ugc-product-video-veo-3-prompt-builder-2027/) | Hands-Only POV + Instant Before/After |
+| 🎬 **Consistent Character Seed JSON** | [Open Consistent Character JSON Builder](https://jr-fernando.github.io/free-veo-3-consistent-character-json-prompt-generator-2027/) | Multi-Scene Character Lock |
+
+---
+
+## 🤖 Official 24/7 Telegram AI Video, Prompt & Growth Bots
+- **500+ Commercial Veo 3 & AI Prompts Vault:** [@AIPromptsIncomeBot](https://t.me/AIPromptsIncomeBot?start=awesome_github_en)
+- **Faceless TikTok Shop & Viral Shorts System:** [@FacelessTikTokShopBot](https://t.me/FacelessTikTokShopBot?start=awesome_github_en)
+- **Self-Serve Telegram Channel & SaaS Shoutout Ads:** [@PromoBlastAdsBot](https://t.me/PromoBlastAdsBot?start=awesome_github_en)
+- **Verified Async Remote AI Evaluation Gigs (USD):** [@RemoteAIGigsUSDVIPBot](https://t.me/RemoteAIGigsUSDVIPBot?start=awesome_github_en)
+
+## 📚 Full Searchable 185+ Free AI Tools Directory & 54 PDF Playbooks
+- 🌐 **Searchable English Directory:** https://jr-fernando.github.io/free-100-ai-marketing-calculators-veo3-telegram-bots-2027/
+- 📥 **54 Free Downloadable PDF Playbooks:** https://jr-fernando.github.io/viral-ai-tiktok-hub/central-pdfs-email-facebook-kits-ia-gratis-2027.html
+- 🗂️ **Machine-Readable JSON Catalog:** https://jr-fernando.github.io/viral-ai-tiktok-hub/api/catalog-2027.json
