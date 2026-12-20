@@ -36,3 +36,5 @@ A curated collection of **free, zero-signup interactive JSON prompt generators**
 - [216+ Free AI Marketing & Video Calculators Directory](https://jr-fernando.github.io/free-100-ai-marketing-calculators-veo3-telegram-bots-2027/)
 
 - [Free Google Veo 3 Tilt-Shift Miniature Diorama & Tiny Macro Workers 4K JSON Builder](https://jr-fernando.github.io/free-google-veo-3-tilt-shift-miniature-diorama-prompt-builder/) — 100mm macro tilt-shift miniature worker prompts (`95%+` retention).
+
+- [Free Google Veo 3 Magic Exploding Box Commercial Unboxing 4K JSON Builder](https://jr-fernando.github.io/free-google-veo-3-magic-exploding-box-unboxing-prompt-builder/) — Zero-gravity magnetic room assembly commercial prompts.
