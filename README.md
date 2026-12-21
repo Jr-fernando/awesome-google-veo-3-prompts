@@ -40,3 +40,5 @@ A curated collection of **free, zero-signup interactive JSON prompt generators**
 - [Free Google Veo 3 Magic Exploding Box Commercial Unboxing 4K JSON Builder](https://jr-fernando.github.io/free-google-veo-3-magic-exploding-box-unboxing-prompt-builder/) — Zero-gravity magnetic room assembly commercial prompts.
 
 - [Free Google Veo 3 Macro Food Commercial & Slow-Motion Restaurant Ad 4K JSON Builder](https://jr-fernando.github.io/free-google-veo-3-macro-food-commercial-restaurant-ad-builder/) — 85mm 120fps tabletop food & beverage commercial prompts.
+
+- [Free Google Veo 3 Multi-Scene 24-Second Chained Storyboard 4K JSON Builder](https://jr-fernando.github.io/free-google-veo-3-multi-scene-storyboard-json-builder/) — Chain 3x 8s Veo 3 clips with locked character & lighting.
