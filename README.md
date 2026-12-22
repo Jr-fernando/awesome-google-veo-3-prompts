@@ -42,3 +42,5 @@ A curated collection of **free, zero-signup interactive JSON prompt generators**
 - [Free Google Veo 3 Macro Food Commercial & Slow-Motion Restaurant Ad 4K JSON Builder](https://jr-fernando.github.io/free-google-veo-3-macro-food-commercial-restaurant-ad-builder/) — 85mm 120fps tabletop food & beverage commercial prompts.
 
 - [Free Google Veo 3 Multi-Scene 24-Second Chained Storyboard 4K JSON Builder](https://jr-fernando.github.io/free-google-veo-3-multi-scene-storyboard-json-builder/) — Chain 3x 8s Veo 3 clips with locked character & lighting.
+
+- 🎞️ **3-Scene (24s) Character-Consistent Veo 3.1 Storyboard Compiler:** https://jr-fernando.github.io/free-veo-3-multi-scene-character-consistency-storyboard/
