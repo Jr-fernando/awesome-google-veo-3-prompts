@@ -33,7 +33,7 @@ A curated collection of **free, zero-signup interactive JSON prompt generators**
 ## Architectural Renovation Timelapses & FPV Drone Fly-Throughs (2027 Update)
 - [Free Google Veo 3 Room Transformation & Construction Timelapse 4K JSON Builder](https://jr-fernando.github.io/free-google-veo-3-room-transformation-timelapse-prompt-builder/) — Locked-tripod room makeover & luxury pool hyperlapse prompts.
 - [Free Google Veo 3 FPV Drone Commercial Fly-Through 4K JSON Builder](https://jr-fernando.github.io/free-google-veo-3-fpv-drone-commercial-flythrough-prompt-builder/) — Continuous one-take FPV drone cinema prompts.
-- [216+ Free AI Marketing & Video Calculators Directory](https://jr-fernando.github.io/free-100-ai-marketing-calculators-veo3-telegram-bots-2027/)
+- [300+ Free AI Marketing & Video Calculators Directory](https://jr-fernando.github.io/free-100-ai-marketing-calculators-veo3-telegram-bots-2027/)
 
 - [Free Google Veo 3 Tilt-Shift Miniature Diorama & Tiny Macro Workers 4K JSON Builder](https://jr-fernando.github.io/free-google-veo-3-tilt-shift-miniature-diorama-prompt-builder/) — 100mm macro tilt-shift miniature worker prompts (`95%+` retention).
 
